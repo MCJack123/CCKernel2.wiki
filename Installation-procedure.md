@@ -19,7 +19,8 @@ Installation procedure:
 * Copy: permissions/usr.lib.permissions -> /usr/lib/.permissions
 * Copy: permissions/var.permissions -> /var/.permissions
 * Copy: permissions/var.logs.permissions -> /var/logs/.permissions
-* Append: /startup.lua -> [[shell.run("/boot/CCKernel2.lua")]]
+* Append: /startup.lua -> shell.run("/boot/CCKernel2.lua")
+
 Post-installation procedure:
 * Create password file
 * Reboot
